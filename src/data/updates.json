@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-07",
+    "text": "Boar description updated to note its fear of fire and frightened state",
+    "href": "/creatures/"
+  },
+  {
     "date": "2026-11-23",
     "text": "Writhan trophy drops updated on the Valheim wiki",
     "href": "/creatures/"
@@ -32,11 +37,6 @@
   {
     "date": "2026-09-21",
     "text": "New entries: Barka creature and Pulled Bear food",
-    "href": "/creatures/"
-  },
-  {
-    "date": "2026-09-14",
-    "text": "Deep North creature added: Moose (new moose data with drops)",
     "href": "/creatures/"
   }
 ]

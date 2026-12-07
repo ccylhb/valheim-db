@@ -431,7 +431,7 @@
   "effect": "",
   "materials": "x1 x2 x1 x2",
   "description": "A convenient meal, often favoured by travelling merchants.",
-  "icon": ""
+  "icon": "/icons/meat_in_bread.png"
  },
  {
   "name": "Meat platter",
