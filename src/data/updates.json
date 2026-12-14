@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-14",
+    "text": "Moose health stars expanded (1000/2000/3000); Iron pickaxe material cost raised at higher tier",
+    "href": "/creatures/"
+  },
+  {
     "date": "2026-12-07",
     "text": "Boar description updated to note its fear of fire and frightened state",
     "href": "/creatures/"
@@ -33,10 +38,5 @@
     "date": "2026-10-05",
     "text": "Added new creature Writhan and Shield of Roots weapon from latest wiki update",
     "href": "/creatures"
-  },
-  {
-    "date": "2026-09-21",
-    "text": "New entries: Barka creature and Pulled Bear food",
-    "href": "/creatures/"
   }
 ]
